@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="DiemThiThpt.Api/DiemThiThpt.Api.csproj" />
+  <Project Path="DiemThiThpt.Core/DiemThiThpt.Core.csproj" />
+  <Project Path="DiemThiThpt.Crawler/DiemThiThpt.Crawler.csproj" />
+  <Project Path="DiemThiThpt.Infrastructure/DiemThiThpt.Infrastructure.csproj" />
+</Solution>
